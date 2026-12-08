@@ -5,12 +5,11 @@ This repository contains the data-processing, analysis, training, and test-evalu
 ## Associated publication
 
 **AI-Based Time-Series Modeling for High-Voltage DC Photocathode Gun Conditioning**  
-Authors: Sai Sumanth Kantamneni
+Authors: Sai Sumanth Kantamneni, Erdong Wang
 Journal: Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment  
 Status: Accepted 
-DOI: 
+DOI: https://doi.org/10.1016/j.nima.2026.172178
 
-Please cite the associated publication if you use this work. A BibTeX citation can be added once the bibliographic details are final.
 
 ## Data availability 
 The experimental data supporting this study are available from the corresponding author upon request. Raw and processed experimental data are **not included** in this repository.
@@ -238,9 +237,4 @@ Trains the model used for comparison. It produces both MiniROCKET + Ridge classi
 - The 25 seed combinations are repeated computational runs, not 25 independent experimental datasets.
 - The `full_checkpoint.pth` files store local training/test paths. Inspect checkpoints and output reports before sharing them publicly.
 
-## Citation
-
-If you use this repository, please cite the associated journal article:
-
-> [Complete publication citation to be added when available.]
 
