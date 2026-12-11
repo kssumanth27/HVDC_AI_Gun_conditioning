@@ -7,7 +7,7 @@ This repository contains the data-processing, analysis, training, and test-evalu
 **AI-Based Time-Series Modeling for High-Voltage DC Photocathode Gun Conditioning**  
 Authors: Sai Sumanth Kantamneni, Erdong Wang\
 Journal: Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment\
-Status: Accepted\
+Status: Published\
 DOI: https://doi.org/10.1016/j.nima.2026.172178\
 
 
